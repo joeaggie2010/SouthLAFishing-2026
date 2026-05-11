@@ -568,6 +568,97 @@ function HomeTab({ catches, angler, setPhotoModal, polls, messages, setActiveTab
         </div>
       </div>
 
+      <div className="card-edge bg-amber-50/80 rounded-sm p-4 border border-stone-300">
+        <h3 className="display-font text-xl text-stone-800 mb-3 flex items-center gap-2"><Fish size={18} /> Local Guides</h3>
+        <p className="text-xs text-stone-600 mb-2 serif-font italic">For current conditions, charters, or local intel</p>
+        <div className="grid grid-cols-2 gap-2">
+          <QuickLink href="tel:9858564477" label="Capt. Marty LaCoste" sub="Absolute · Dularge" />
+          <QuickLink href="tel:9856881715" label="Capt. Gerald Ellender" sub="Dularge area" />
+          <QuickLink href="tel:9858700311" label="Capt. Joel Giroir" sub="Cajun Waters · Pickets" />
+        </div>
+      </div>
+
+      <div className="card-edge bg-amber-50/80 rounded-sm p-4 border border-stone-300">
+        <h3 className="display-font text-xl text-stone-800 mb-2 flex items-center gap-2"><Wind size={18} /> Weather & Sea Conditions</h3>
+        <p className="text-xs text-stone-600 mb-3 serif-font italic">Check daily — forecasts update 4x/day</p>
+        <div className="grid grid-cols-2 gap-2">
+          <a href="https://forecast.weather.gov/MapClick.php?lat=29.247&lon=-90.66&FcstType=text" target="_blank" rel="noreferrer" className="block bg-stone-50 hover:bg-amber-100 transition-colors p-2 rounded-sm border border-stone-300">
+            <div className="display-font text-sm text-stone-800">Cocodrie Land Forecast</div>
+            <div className="mono-font text-[10px] text-stone-500 tracking-wider">7-day · temp · rain · wind</div>
+          </a>
+          <a href="https://forecast.weather.gov/product.php?site=NWS&product=CWF&issuedby=LIX" target="_blank" rel="noreferrer" className="block bg-stone-50 hover:bg-amber-100 transition-colors p-2 rounded-sm border border-stone-300">
+            <div className="display-font text-sm text-stone-800">Marine Forecast</div>
+            <div className="mono-font text-[10px] text-stone-500 tracking-wider">GMZ550 zone · winds · seas</div>
+          </a>
+          <a href="https://www.windfinder.com/forecast/cocodrie_marina" target="_blank" rel="noreferrer" className="block bg-stone-50 hover:bg-amber-100 transition-colors p-2 rounded-sm border border-stone-300">
+            <div className="display-font text-sm text-stone-800">Windfinder</div>
+            <div className="mono-font text-[10px] text-stone-500 tracking-wider">Hourly wind direction</div>
+          </a>
+          <a href="https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOm51bGwsImNlbnRlciI6Wy05MC42NiwyOS4yNDddLCJsb2NhdGlvbiI6Wy05MC42NiwyOS4yNDddLCJ6b29tIjo3fSwiYW5pbWF0aW5nIjpmYWxzZSwiYmFzZSI6InN0YW5kYXJkIiwiYXJ0Y2MiOmZhbHNlLCJjb3VudHkiOmZhbHNlLCJjd2EiOmZhbHNlLCJyZmMiOmZhbHNlLCJzdGF0ZSI6ZmFsc2UsIm1lbnUiOnRydWUsInNob3J0RnVzZWRPbmx5IjpmYWxzZSwib3BhY2l0eSI6eyJhbGVydHMiOjAuOCwibG9jYWwiOjAuNiwibG9jYWxTdGF0aW9ucyI6MC44LCJuYXRpb25hbCI6MC42fX0%3D" target="_blank" rel="noreferrer" className="block bg-stone-50 hover:bg-amber-100 transition-colors p-2 rounded-sm border border-stone-300">
+            <div className="display-font text-sm text-stone-800">Live Radar</div>
+            <div className="mono-font text-[10px] text-stone-500 tracking-wider">Storm tracking</div>
+          </a>
+        </div>
+        <div className="mt-3 pt-3 border-t border-stone-300/50 text-[10px] mono-font tracking-wider text-stone-500">
+          GO/NO-GO RULES: Lightning visible → off the water immediately · Sustained &gt;20 mph → interior only · Small craft advisory → stay home or sheltered bayous
+        </div>
+      </div>
+
+      <div className="card-edge bg-amber-50/80 rounded-sm p-4 border border-stone-300">
+        <h3 className="display-font text-xl text-stone-800 mb-2 flex items-center gap-2"><Fish size={18} /> Regulations Cheat Sheet</h3>
+        <p className="text-xs text-stone-600 mb-3 serif-font italic">LA Saltwater · per angler per day</p>
+        <table className="w-full text-xs">
+          <thead>
+            <tr className="border-b border-stone-300">
+              <th className="text-left py-1 mono-font tracking-wider text-stone-600">SPECIES</th>
+              <th className="text-center py-1 mono-font tracking-wider text-stone-600">SLOT</th>
+              <th className="text-center py-1 mono-font tracking-wider text-stone-600">LIMIT</th>
+            </tr>
+          </thead>
+          <tbody className="text-stone-800">
+            <tr className="border-b border-stone-200/50">
+              <td className="py-1.5"><span className="font-bold">Speckled Trout</span><div className="text-[10px] text-stone-500 italic">only 2 over 20"</div></td>
+              <td className="py-1.5 text-center">13–20"</td>
+              <td className="py-1.5 text-center font-bold">15</td>
+            </tr>
+            <tr className="border-b border-stone-200/50">
+              <td className="py-1.5"><span className="font-bold">Redfish</span><div className="text-[10px] text-stone-500 italic">only 1 over 27"</div></td>
+              <td className="py-1.5 text-center">16–27"</td>
+              <td className="py-1.5 text-center font-bold">5</td>
+            </tr>
+            <tr className="border-b border-stone-200/50">
+              <td className="py-1.5"><span className="font-bold">Black Drum</span></td>
+              <td className="py-1.5 text-center">16–27"</td>
+              <td className="py-1.5 text-center font-bold">5</td>
+            </tr>
+            <tr className="border-b border-stone-200/50">
+              <td className="py-1.5"><span className="font-bold">Sheepshead</span></td>
+              <td className="py-1.5 text-center">15" min</td>
+              <td className="py-1.5 text-center font-bold">8</td>
+            </tr>
+            <tr className="border-b border-stone-200/50">
+              <td className="py-1.5"><span className="font-bold">Flounder</span></td>
+              <td className="py-1.5 text-center">12" min</td>
+              <td className="py-1.5 text-center font-bold">10</td>
+            </tr>
+            <tr>
+              <td className="py-1.5"><span className="font-bold">Spanish Mackerel</span></td>
+              <td className="py-1.5 text-center">12" min (fork)</td>
+              <td className="py-1.5 text-center font-bold">15</td>
+            </tr>
+          </tbody>
+        </table>
+        <div className="mt-3 pt-2 border-t border-stone-300/50 text-[10px] text-stone-600 leading-relaxed">
+          <div className="mono-font tracking-wider mb-1">REMINDERS</div>
+          <ul className="space-y-0.5">
+            <li>→ LA Saltwater License required (buy at <span className="mono-font">louisianaoutdoors.com</span>)</li>
+            <li>→ Federal waters (&gt;10.357 mi offshore) have different limits — Blue Point Rigs may cross this line</li>
+            <li>→ Fillet rule: launching south of Hwy 90 + 2+ days = up to triple fillet limit (skin must remain for ID, bagged by species/date)</li>
+            <li>→ Verify before trip — regs change annually. <a href="https://www.wlf.louisiana.gov/page/saltwater-fishing" target="_blank" rel="noreferrer" className="text-orange-800 underline">LDWF site</a></li>
+          </ul>
+        </div>
+      </div>
+
       <div className="card-edge rounded-sm p-4 border-l-4 border-orange-700 bg-amber-100/80">
         <div className="flex items-start gap-2">
           <AlertTriangle className="text-orange-700 flex-shrink-0 mt-0.5" size={18} />
@@ -1083,8 +1174,8 @@ function PlanTab() {
   const days = [
     { date: 'WED · MAY 13', label: 'FEEL-IT-OUT DAY', coef: 78, solunar: 'High', tier: 'normal', sunrise: '6:11 AM', sunset: '7:47 PM',
       tide: 'High 10:07 AM (1.0\') → Low 7:32 PM (0.2\')', strategy: 'Stay close. Learn the boat in unfamiliar water.',
-      spot: 'Lake Mechant or Sister Lake', backup: 'Bayou Dularge shorelines',
-      timeline: [['5:00 AM', 'Bait up at Falgout. Live shrimp + ice.'], ['5:45 AM', 'Cast off. Easy run south.'], ['6:30 AM', 'Topwater on shallow shell — bone Skitter Walk.'], ['8:30 AM', 'Switch to popping cork + live shrimp.'], ['11:00 AM-3:00 PM', 'Drift the deeper holes (4-6 ft) on falling tide.'], ['3:00 PM', 'Watch radar. Storms typically pop 2-5 PM.'], ['5:00 PM', 'Back at dock by 5 to be safe.']]
+      spot: 'Lake Mechant (north end) or Bayou Raccourci', backup: 'Lake De Cade, Goose Bay',
+      timeline: [['5:00 AM', 'Bait up at Falgout. Live shrimp + ice.'], ['5:45 AM', 'Cast off. Easy run south down Bayou Dularge.'], ['6:30 AM', 'Topwater on shallow shell — bone Skitter Walk.'], ['8:30 AM', 'Switch to popping cork + live shrimp, or Matrix Shad (green hornet/tiger bait).'], ['11:00 AM-3:00 PM', 'Drift the deeper holes (4-6 ft) on falling tide.'], ['3:00 PM', 'Watch radar. Storms typically pop 2-5 PM.'], ['5:00 PM', 'Back at dock by 5 to be safe.']]
     },
     { date: 'THU · MAY 14', label: 'BUILD DAY', coef: 88, solunar: 'High', tier: 'good', sunrise: '6:10 AM', sunset: '7:47 PM',
       tide: 'High 9:20 AM (1.1\') → Low 8:05 PM (-0.1\')', strategy: 'Step out further. Pelto run if wind under 12 mph.',
@@ -1093,13 +1184,13 @@ function PlanTab() {
     },
     { date: 'FRI · MAY 15', label: 'PEAK DAY', coef: 95, solunar: 'V. HIGH', tier: 'peak', sunrise: '6:10 AM', sunset: '7:48 PM',
       tide: 'High 9:21 AM (1.2\') → Low 8:48 PM (-0.2\')', strategy: 'Best fishing conditions of the year-class. Make this your big day.',
-      spot: 'Pelto reefs (calm) OR Mechant (windy)', backup: 'Sister, Raccourci',
+      spot: 'Pelto reefs (calm) OR N. Mechant + Bayou Raccourci (windy)', backup: 'Sister Lake, Lake De Cade',
       timeline: [['4:30 AM', 'Pre-dawn. Check marine forecast.'], ['5:00 AM', 'Bait up. Top off fuel.'], ['5:30 AM', 'Cast off in dark.'], ['6:10 AM', 'Sunrise topwater bite. Bone Spook or She Pup.'], ['7:30 AM-12:00 PM', 'Plastics + live shrimp. Move every 30 min.'], ['12:30-5:00 PM', 'Falling tide is firing. Stay on it.'], ['5:30 PM', 'Run home before light fades.']]
     },
     { date: 'SAT · MAY 16', label: 'NEW MOON FINALE', coef: 98, solunar: 'V. HIGH', tier: 'peak', sunrise: '6:09 AM', sunset: '7:48 PM',
-      tide: 'High 9:59 AM (1.3\') → Low 9:41 PM (-0.3\')', strategy: 'Sight-cast reds at dawn, then reefs on falling tide.',
-      spot: 'Lake Felicity → Pelto/Mechant', backup: 'Bayou Grand Caillou shorelines',
-      timeline: [['4:30 AM', 'Final morning. Make it count.'], ['5:00 AM', 'Bait + fuel + ice.'], ['5:30 AM', 'Head east via ICW to Bayou Grand Caillou.'], ['6:10-8:00 AM', 'Sight-cast tailing reds. Gold spoon. Stealth approach.'], ['8:00 AM-12:00 PM', 'Move to reef structure as sun climbs.'], ['12:00-4:00 PM', 'Strongest falling tide of trip. Fish the drains.'], ['5:30 PM', 'Head in. Pack up boat.']]
+      tide: 'High 9:59 AM (1.3\') → Low 9:41 PM (-0.3\')', strategy: 'New moon = strongest tides of trip. Fish whatever the wind allows.',
+      spot: 'Pelto/Mechant reefs', backup: 'Bayou Raccourci, Goose Bay, Lake De Cade',
+      timeline: [['4:30 AM', 'Final morning. Make it count.'], ['5:00 AM', 'Bait + fuel + ice.'], ['5:30 AM', 'Cast off. Confirm plan with Falgout dock guys morning of.'], ['6:10 AM', 'First light topwater on shallow shell wherever you launch toward.'], ['8:00 AM-12:00 PM', 'Move to reef structure as sun climbs. Pelto/Mechant if calm.'], ['12:00-4:00 PM', 'Strongest falling tide of trip. Fish the drains, points, reef edges.'], ['5:30 PM', 'Head in. Pack up boat.']]
     },
   ];
 
@@ -1112,7 +1203,7 @@ function PlanTab() {
         <div className="space-y-1 text-stone-600">
           <div><span className="mono-font tracking-wider">{`< 15 MPH:`}</span> All spots in play</div>
           <div><span className="mono-font tracking-wider">15–20 MPH:</span> Skip Pelto. Mechant or Sister.</div>
-          <div><span className="mono-font tracking-wider">{`> 20 MPH:`}</span> Interior only — Mechant, Sister, Raccourci</div>
+          <div><span className="mono-font tracking-wider">{`> 20 MPH:`}</span> Stay close — Sister Lake, Bayou Dularge shorelines, interior marsh</div>
           <div className="text-orange-800 mt-2"><span className="mono-font tracking-wider">⚡ LIGHTNING:</span> Off the water immediately.</div>
         </div>
       </div>
@@ -1177,13 +1268,18 @@ function DayCard({ day }) {
 function SpotsTab() {
   const spots = [
     { name: 'Falgout Marina', sub: 'Home Base', lat: 29.4131, lng: -90.7834, run: 'Launch', target: 'Bait + Fuel', wind: 'All conditions', notes: 'Open 5 AM-8 PM. Call ahead for shrimp.', tier: 'home' },
-    { name: 'Lake Mechant', sub: 'Honey Hole', lat: 29.3100, lng: -90.9534, run: '10-15 min S', target: 'Reds + Trout', wind: 'Good in moderate wind', notes: 'Find deep holes, fish bottom.', tier: 'primary' },
-    { name: 'Sister Lake', sub: 'Caillou Lake', lat: 29.2347, lng: -90.9200, run: '15-20 min S', target: 'Trout', wind: 'OK in 10-15 mph', notes: 'Shell reefs in 4-6 ft. Drift with cork.', tier: 'primary' },
-    { name: 'Lake Pelto', sub: 'The Premier', lat: 29.0787, lng: -90.7628, run: '30-40 min S via HNC', target: 'Trout', wind: 'Calm only · <15 mph SE', notes: 'Shell pads, watch for slicks/birds.', tier: 'primary' },
-    { name: 'Lake Raccourci', sub: 'Windy Day Backup', lat: 29.18, lng: -90.70, run: '25-30 min SE', target: 'Reds', wind: 'Best when other spots blown out', notes: 'Protected interior. Oyster shorelines.', tier: 'backup' },
-    { name: 'Lake Felicity', sub: 'Sight-Cast Heaven', lat: 29.22, lng: -90.64, run: '30-40 min E', target: 'Reds', wind: 'Calm + clear water', notes: 'Shallow flats. Dawn approach. Stealth.', tier: 'backup' },
-    { name: 'Caillou Boca', sub: 'The Pass', lat: 29.07, lng: -90.87, run: '35-45 min S', target: 'Trout', wind: 'Calm only · open water', notes: 'Stack on slack-to-moving water.', tier: 'advanced' },
-    { name: 'Timbalier Island', sub: 'Trophy Hunt', lat: 29.0698, lng: -90.4963, run: '40-50 min SE', target: 'Quality Trout', wind: 'Calm only · open Gulf', notes: 'Beachfront. Big fish, big risk.', tier: 'advanced' },
+    { name: 'Lake Mechant — North End', sub: 'Honey Hole (Capt. Ellender)', lat: 29.3100, lng: -90.9534, run: '10-15 min S', target: 'Reds + Trout', wind: 'Good in moderate wind', notes: 'Whole north end holds reds & trout. Both sides of Bayou Raccourci, between Goose Bay and Bayou Raccourci. Fish along the banks.', tier: 'primary' },
+    { name: 'Bayou Raccourci', sub: 'Tributary into N. Mechant', lat: 29.345, lng: -90.928, run: '~10 min S', target: 'Trout, Reds, Flounder', wind: 'Sheltered — good in wind', notes: '15-25 ft deep channel. Anchor on shallow points, throw bait into deeper water. Tsunami swimbaits or double rigs under cork. North end on incoming tide, south end on falling.', tier: 'primary' },
+    { name: 'Goose Bay', sub: 'Mouth at Lake Mechant', lat: 29.32, lng: -90.92, run: '~10 min S', target: 'Reds (gold spoon)', wind: 'Sheltered', notes: 'Fish main points at the mouth, then work entire shoreline with gold spoon. West side canal has 18-ft hole — bull reds & drum stack there. Cracked crab on bottom.', tier: 'primary' },
+    { name: 'Sister Lake', sub: 'Caillou Lake', lat: 29.2347, lng: -90.9200, run: '15-20 min S', target: 'Trout + Reds', wind: 'OK in 10-15 mph', notes: 'Extreme north side holds both trout and reds. Shell reefs marked by white PVC poles. Drift with cork or tight-line.', tier: 'primary' },
+    { name: 'Grand Pass', sub: 'Bulls + Drum (Capt. LaCoste)', lat: 29.27, lng: -90.93, run: '~15 min S', target: 'Bull Reds, Bull Drum', wind: 'Sheltered enough', notes: 'Connects Lake Mechant to Sister Lake — drops to 30-50 ft. Cracked crab on bottom. Drum on falling tide (water from Mechant→Sister), bull reds on rising. Capt. LaCoste has caught drum to 45 lb, reds to 40 lb here.', tier: 'primary' },
+    { name: 'Lake De Cade', sub: 'Local Productive Water', lat: 29.36, lng: -90.81, run: '~15-20 min', target: 'Reds + Trout', wind: 'Sheltered interior', notes: 'Productive year-round, especially fall through spring. Fish flats in front of cuts on falling tide where dirty/clear water meet. Matrix Shad in green hornet/tiger bait. Bayou De Cade also holds reds at S-curves and washouts.', tier: 'primary' },
+    { name: 'Lake Pelto', sub: 'The Premier', lat: 29.0787, lng: -90.7628, run: '30-40 min S via HNC', target: 'Trout', wind: 'Calm only · <15 mph SE', notes: 'Shell pads, watch for slicks/birds. Capt. Tommy Pellegrin\'s go-to.', tier: 'primary' },
+    { name: 'Caillou Boca', sub: 'The Pass', lat: 29.07, lng: -90.87, run: '35-45 min S', target: 'Trout', wind: 'Calm only · open water', notes: 'Pass between bay and Gulf. Trout stack on tide changes. Verify route w/ marina.', tier: 'advanced' },
+    { name: 'Timbalier Island', sub: 'Trophy Hunt', lat: 29.0698, lng: -90.4963, run: '40-50 min SE', target: 'Quality Trout', wind: 'Calm only · open Gulf', notes: 'Beachfront. Big fish, big risk. Verify route w/ marina.', tier: 'advanced' },
+    { name: 'The Pickets', sub: 'CCA Artificial Reef · SS Block 26', lat: 29.1093, lng: -91.0581, run: '~25-30 nm W via Caillou Bay', target: 'Trout (PRIME May)', wind: 'CALM ONLY — open Gulf', notes: '$1.2M artificial reef built 2020. Capt. Bill Lake: 1,800 trout in 3 weeks. ~10 ft depth, 3-ft reef relief. Tandem-rigged plastics 1/4 oz (Cajun pepper / chicken-on-chain Bayou Chubs). Drift first, anchor when you find fish. Incoming tide preferred. NEED CALM SEAS — open Gulf w/ no protection. Hire a guide for first trip.', tier: 'advanced' },
+    { name: 'Mardi Gras Rig', sub: 'Ship Shoal Block 27', lat: 29.10, lng: -91.10, run: '~25-30 nm W (near Pickets)', target: 'Trout', wind: 'CALM ONLY — open Gulf', notes: '6-9 ft depth. Capt. Bill Lake reports 500-600 trout in a day in May. Plastics OR live croakers/shrimp. Multiple companion platforms in area — fish them all. ~2-3 mi west of Pickets. Same calm-water, hire-a-guide caveat.', tier: 'advanced' },
+    { name: 'Blue Point Rigs', sub: 'Furthest west · 35-40 nm', lat: 29.0933, lng: -91.2832, run: '~35-40 nm W', target: 'Trout, Lemonfish', wind: 'CALM ONLY — open Gulf', notes: '~7.6 mi SW of Mardi Gras. Approaching federal water line (~10.357 mi from shore). Different creel limits in fed waters. Long open-water run — only attempt with calm forecast and ideally a guide.', tier: 'advanced' },
   ];
 
   return (
@@ -1346,9 +1442,11 @@ function CatchForm({ onSubmit, angler }) {
         </Field>
         <Field label="LOCATION">
           <select value={form.location} onChange={e => update('location', e.target.value)} className="w-full px-2 py-1.5 border-2 border-stone-700 bg-amber-50 rounded-sm">
-            <option>Lake Mechant</option><option>Sister Lake</option><option>Lake Pelto</option>
-            <option>Lake Raccourci</option><option>Lake Felicity</option><option>Caillou Boca</option>
-            <option>Timbalier Island</option><option>Bayou Dularge</option><option>Bayou Grand Caillou</option><option>Other</option>
+            <option>Lake Mechant</option><option>Bayou Raccourci</option><option>Goose Bay</option>
+            <option>Grand Pass</option><option>Sister Lake</option><option>Lake De Cade</option>
+            <option>Lake Pelto</option><option>Caillou Boca</option><option>Timbalier Island</option>
+            <option>The Pickets</option><option>Mardi Gras Rig</option><option>Blue Point Rigs</option>
+            <option>Bayou Dularge</option><option>Bayou Grand Caillou</option><option>Other</option>
           </select>
         </Field>
         <Field label="LURE / BAIT">
